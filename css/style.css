@@ -1,0 +1,149 @@
+h3 {
+  font-weight: 600;
+  font-size: clamp(1.5rem, 0.0625rem + 2vw, 1.5625rem);
+}
+
+p {
+  font-weight: 200;
+  font-size: clamp(0.9375rem, 0.0625rem + 2vw, 1.125rem);
+}
+
+.cards, .grid--supervisor, .grid--team-builder, .grid--karma, .grid--calculator {
+  background-color: hsl(0, 0%, 100%);
+  width: 18.75rem;
+  height: 13.75rem;
+  margin-bottom: 1.875rem;
+  border-radius: 0.5rem;
+  padding: 1.625rem;
+  box-shadow: 0.25rem 0.75rem 1.25rem 0.25rem rgba(0, 0, 0, 0.5);
+}
+.cards h3, .grid--supervisor h3, .grid--team-builder h3, .grid--karma h3, .grid--calculator h3 {
+  margin-bottom: 0.625rem;
+}
+.cards img, .grid--supervisor img, .grid--team-builder img, .grid--karma img, .grid--calculator img {
+  float: right;
+  margin-top: 1.25rem;
+}
+
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 100;
+  }
+}
+#header-content, .grid {
+  animation: fade-in 3s ease-in forwards;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(0, 0%, 95%);
+  font-size: 0.9375rem;
+  font-family: Poppins, sans-serif;
+}
+body h3 {
+  color: hsl(234, 12%, 34%);
+}
+body p {
+  color: hsl(212, 6%, 44%);
+}
+
+.grid {
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto;
+  gap: 0.625rem;
+}
+
+#header-content {
+  margin-top: 3.125rem;
+  width: 18.75rem;
+}
+#header-content .line {
+  letter-spacing: 0.125rem;
+  word-spacing: 0.125rem;
+  margin-bottom: 0.1875rem;
+  font-size: 1.1875rem;
+}
+#header-content h3 {
+  margin-bottom: 0.625rem;
+}
+#header-content p {
+  margin-bottom: 2.5rem;
+  padding: 0.4375rem;
+}
+
+#footer .attribution {
+  font-size: 11px;
+  text-align: center;
+  margin: 1.875rem 0;
+}
+#footer .attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+.container {
+  display: grid;
+  align-items: center;
+  justify-content: center;
+}
+
+@media screen and (min-width: 56.25em) {
+  .grid {
+    display: flex;
+    flex-direction: row;
+  }
+  .grid--team-builder {
+    margin-top: -7.5rem;
+  }
+  .grid--team-builder:hover {
+    transform: scale(1.1, 1.1);
+  }
+  .grid--karma {
+    margin-top: 1.875rem;
+  }
+  .grid--karma:hover {
+    transform: scale(1.1, 1.1);
+  }
+  .grid--supervisor {
+    margin-right: 1.25rem;
+  }
+  .grid--supervisor:hover {
+    transform: scale(1.1, 1.1);
+  }
+  .grid--calculator {
+    margin-left: 1.25rem;
+  }
+  .grid--calculator:hover {
+    transform: scale(1.1, 1.1);
+  }
+  #header-content {
+    width: 37.5rem;
+    text-align: center;
+    margin-bottom: 7.5rem;
+    margin-left: 10.625rem;
+  }
+}
+.grid--supervisor {
+  border-top: 0.3125rem solid hsl(180, 62%, 55%);
+}
+
+.grid--team-builder {
+  border-top: 0.3125rem solid hsl(0, 78%, 62%);
+}
+
+.grid--karma {
+  border-top: 0.3125rem solid hsl(34, 97%, 64%);
+}
+
+.grid--calculator {
+  border-top: 0.3125rem solid hsl(212, 86%, 64%);
+}
+
+/*# sourceMappingURL=style.css.map */
