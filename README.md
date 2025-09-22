@@ -34,8 +34,9 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [solution URL here](https://your-solution-url.com)
-- Live Site URL: [live site URL here](https://your-live-site-url.com)
+- Solution URL: [solution URL here]([https://your-solution-url.com](https://github.com/Rafman0/Four-card-feature-section.git))
+- Live Site URL: [live site URL here](https://rafman0.github.io/Four-card-feature-section/
+)
 
 ## My process
 
@@ -91,4 +92,5 @@ And for always striving to become good at something, it has always helped me, an
 This challenge is one of the most difficult i've done. And i'm very proud of myself for overcoming and making the layout to look just like it is supposed to look like, it was really worth the challenge, i really felt every part of it.
 
 And i want to Appreciate Frontend Mentor for their platform, and challenges.
+
 
